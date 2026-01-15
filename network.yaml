@@ -75,7 +75,7 @@ network_profile:
     - "productivity"
     - "hr"
   country: "Worldwide"
-  required_openagents_version: "0.7.0"
+  required_openagents_version: "0.8.1"
   capacity: 50
   authentication:
     type: "none"
